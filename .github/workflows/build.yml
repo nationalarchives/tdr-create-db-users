@@ -9,7 +9,7 @@ jobs:
     permissions:
       id-token: write
       contents: write
-    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_build.yml@cd62f21505397a0dc62bda0384f0101f7ccaca2a # v0.0.54
+    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_build.yml@f309d6765bda2d6320c581fb66563685daf65645 # v0.0.57
     with:
       lambda-name: create-keycloak-user
       java-version: ${{vars.JAVA_RUNTIME}}
@@ -25,7 +25,7 @@ jobs:
     permissions:
       id-token: write
       contents: write
-    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_build.yml@cd62f21505397a0dc62bda0384f0101f7ccaca2a # v0.0.54
+    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_build.yml@f309d6765bda2d6320c581fb66563685daf65645 # v0.0.57
     with:
       lambda-name: create-db-users
       java-version: ${{vars.JAVA_RUNTIME}}
